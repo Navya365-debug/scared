@@ -1,0 +1,2 @@
+# scared
+newbie to github
